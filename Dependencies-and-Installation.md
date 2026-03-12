@@ -1,16 +1,13 @@
 <h2><img src="https://i.imgur.com/3UA4xwp.png" width="20" align="top">&ensp;Dependencies</h2>
 
 
-
 - **Python 3.8+**
 
-- **pandas**, **numpy**, **pysam**, **psutil** (Python libraries)
+- **Bowtie2** or **Hisat2**
 
-- **Bowtie2** or **Hisat2** - Read aligners
+- **Salmon**
 
-- **Salmon** - Quantification
-
-- **Samtools** - BAM/SAM processing
+- **Samtools**
 
 - **Diamond** (optional, for reference-based analysis)
 
@@ -35,24 +32,16 @@ pip install pandas numpy pysam psutil
 1. Clone the repository:
 
 ```bash
-
 git clone https://github.com/ericbretz/transrate2.git
 
 cd TransRate2
-
 ```
 
 
 
-2. (Optional) Set up a virtual environment and install Python dependencies:
+2. Install Python dependencies:
 
 ```bash
-
-python3 -m venv venv
-
-source venv/bin/activate
-
 pip install pandas numpy pysam psutil
-
 ```
 
