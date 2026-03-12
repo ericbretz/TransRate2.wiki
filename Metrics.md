@@ -68,12 +68,12 @@ One row per assembly. Reference columns are appended when `--reference` is provi
 | `score` | Overall assembly score: harmonic mean of all per-contig scores × (`good_reads / total_reads`). |
 | `optimalScore` | The assembly score achieved when all contigs scoring at or below `cutoff` are excluded. |
 
-<h2>Reference comparison statistics (`--reference` only)</h2>
+<h2>Reference comparison statistics (`--reference`)</h2>
 
 | Column | Description |
 |---|---|
 | `CRBBhits` | Total number of assembly contigs submitted for CRBB. |
-| `nContigsWithCRBB` | Number of assembly contigs that have at least one conditional reciprocal best BLAST (CRBB) hit to the reference. 
+| `nContigsWithCRBB` | Number of assembly contigs that have at least one CRBB hit to the reference. 
 | `pContigsWithCRBB` | Proportion of assembly contigs with a CRBB hit. |
 | `nRefsWithCRBB` | Number of reference sequences that have at least one CRBB hit from the assembly. |
 | `pRefsWithCRBB` | Proportion of reference sequences with a CRBB hit. |
