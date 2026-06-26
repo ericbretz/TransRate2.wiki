@@ -92,7 +92,7 @@ One row per assembly. Reference columns are appended when `--reference` is provi
 
 ---
 
-<h2><img src="https://i.imgur.com/3UA4xwp.png" width="20" align="top">&ensp;`assembly.contigs.csv`</h2>
+<h2><img src="https://i.imgur.com/3UA4xwp.png" width="20" align="top">&ensp;assembly.contigs.csv</h2>
 
 One row per contig
 
