@@ -123,7 +123,7 @@ One row per contig
 
 ---
 
-<h2><img src="https://i.imgur.com/3UA4xwp.png" width="20" align="top">&ensp;`assembly_score_optimisation.csv`</h2>
+<h2><img src="https://i.imgur.com/3UA4xwp.png" width="20" align="top">&ensp;assembly_score_optimisation.csv</h2>
 
 | Column | Description |
 |---|---|
