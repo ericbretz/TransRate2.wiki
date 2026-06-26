@@ -68,7 +68,7 @@ One row per assembly. Reference columns are appended when `--reference` is provi
 | `score` | Overall assembly score: harmonic mean of all per-contig scores × (`good_reads / total_reads`). |
 | `optimalScore` | The assembly score achieved when all contigs scoring at or below `cutoff` are excluded. |
 
-<h2>Reference comparison statistics (`--reference`)</h2>
+<h2><img src="https://i.imgur.com/3UA4xwp.png" width="20" align="top">Reference comparison statistics (--reference)</h2>
 
 | Column | Description |
 |---|---|
